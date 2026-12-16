@@ -64,6 +64,11 @@ document.addEventListener("DOMContentLoaded", () => {
         // Smooth scrolling with menu close
         document.querySelectorAll("#main-nav a").forEach(link => {
             link.addEventListener("click", function (e) {
+                // Only intercept in-page anchors. Page links must navigate normally.
+                if (!this.getAttribute("href").startsWith("#")) {
+                    return;
+                }
+
                 e.preventDefault();
 
                 const target = document.querySelector(this.getAttribute("href"));
@@ -82,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     target.scrollIntoView({behavior: "smooth"});
                 }
 
-                
+
             });
         });
 
