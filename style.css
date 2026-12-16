@@ -139,12 +139,6 @@ nav a {
 
 nav a:hover { text-decoration: underline; }
 
-/* Link for the section currently on screen */
-nav a.current {
-    text-decoration-thickness: 3px;
-    text-underline-offset: 6px;
-}
-
 /* Desktop view */
 @media (min-width: 768px) {
     #menu-toggle {

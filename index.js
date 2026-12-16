@@ -61,36 +61,6 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
 
-        // Smooth scrolling with menu close
-        document.querySelectorAll("#main-nav a").forEach(link => {
-            link.addEventListener("click", function (e) {
-                // Only intercept in-page anchors. Page links must navigate normally.
-                if (!this.getAttribute("href").startsWith("#")) {
-                    return;
-                }
-
-                e.preventDefault();
-
-                const target = document.querySelector(this.getAttribute("href"));
-
-                // Only close menu if we're in mobile mode
-                if (window.innerWidth < 768) {
-                    nav.classList.remove("active");
-                    menuBtn.textContent = "☰ Menu"; // reset button text
-                    setTimeout(() => {
-                        target.scrollIntoView({
-                            behavior: "smooth"
-                        });
-                    }, 0);
-                }
-                else{
-                    target.scrollIntoView({behavior: "smooth"});
-                }
-
-
-            });
-        });
-
     }
 
     // Back to top button: show it once the user scrolls down
@@ -106,27 +76,6 @@ document.addEventListener("DOMContentLoaded", () => {
         backToTop.addEventListener("click", () => {
             window.scrollTo({ top: 0, behavior: "smooth" });
         });
-    }
-
-    // Highlight the nav link for the section currently on screen
-    const navLinks = document.querySelectorAll("#main-nav a");
-    const sections = document.querySelectorAll("main section[id]");
-
-    if ("IntersectionObserver" in window && navLinks.length && sections.length) {
-        const observer = new IntersectionObserver(entries => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    navLinks.forEach(link => {
-                        link.classList.toggle("current", link.getAttribute("href") === "#" + entry.target.id);
-                    });
-                }
-            });
-        }, {
-            // A section counts as "current" when it crosses the middle of the screen
-            rootMargin: "-45% 0px -50% 0px"
-        });
-
-        sections.forEach(section => observer.observe(section));
     }
 
 });
