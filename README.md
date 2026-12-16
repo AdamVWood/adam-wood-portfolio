@@ -6,44 +6,58 @@ A responsive personal portfolio website built with HTML, CSS, and JavaScript to 
 
 This portfolio website serves as a central place to showcase my programming projects, technical skills, education, work experience, leadership, achievements, volunteer work, and professional development.
 
-It was created as part of my web development learning phase to practice building responsive and interactive websites using core frontend technologies while building a professional online presence.
+It was created as part of my web development learning journey to practise building responsive and interactive websites using core frontend technologies while developing a professional online presence.
 
 ## Features
 
-* Responsive design for desktop and mobile devices
-* Mobile navigation menu with animated opening and closing
-* Dark mode toggle that remembers your choice and follows your device setting by default
-* Smooth scrolling navigation
-* Navigation highlights the section currently on screen
-* Back to top button
-* About section introducing my background and interests
-* Education section covering my university and secondary education
-* Skills section highlighting technical abilities
-* Projects section showcasing completed software projects
-* Work Experience section
-* Leadership section
-* Volunteer Work section
-* Achievements section
-* Contact section with email, GitHub, LinkedIn, and location links
+- Responsive design for desktop and mobile devices
+- Mobile navigation menu with animated opening and closing
+- Dark mode toggle that remembers your choice and follows your device setting by default
+- Smooth scrolling navigation
+- Navigation highlights the section currently on screen
+- Back-to-top button
+- Separate Home, Projects, and Experience pages
+- About section introducing my background and interests
+- Education section covering my university and secondary education
+- Skills section highlighting technical abilities
+- Projects page showcasing software and web development projects
+- Experience page covering work experience, leadership, and volunteer work
+- Achievements section
+- Contact section with email, GitHub, LinkedIn, and location links
 
 ## Technologies Used
 
-* HTML
-* CSS
-* JavaScript
-* Git & GitHub
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
 
 ## Projects Featured
 
+### Handproof
+
+A university group project involving the development of a platform prototype designed to help homeowners find trustworthy tradespeople through verified profiles.
+
+**Technologies:**
+- HTML
+- CSS
+- JavaScript
+
+**My Contributions:**
+- Served as group leader and front-end developer
+- Developed the website prototype
+- Contributed to research and user feedback collection
+
+[View the project on GitHub](https://github.com/AdamVWood/Handproof)
+
 ### Personal Finance Tracker
 
-A Python and SQLite application for recording income and expenses, managing categories, and managing financial transactions with full CRUD functionality.
+A Python and SQLite application for recording income and expenses, managing categories, and managing financial transactions through full CRUD functionality.
 
-Technologies:
-
-* Python
-* SQLite
-* SQL
+**Technologies:**
+- Python
+- SQLite
+- SQL
 
 [View the project on GitHub](https://github.com/Add9treetrunks/Finance-Tracker)
 
@@ -51,11 +65,10 @@ Technologies:
 
 A Python and SQLite inventory management application featuring relational database design, foreign keys, stock management, CRUD operations, low-stock reporting, and inventory value calculations.
 
-Technologies:
-
-* Python
-* SQLite
-* SQL
+**Technologies:**
+- Python
+- SQLite
+- SQL
 
 [View the project on GitHub](https://github.com/Add9treetrunks/Inventory-Management-System)
 
@@ -63,11 +76,12 @@ Technologies:
 
 A web-based dashboard for tracking budgets, spending, and investments in one view, built for long-term personal use.
 
-Technologies:
-
-* Python (Flask)
-* SQLite
-* HTML, CSS, and JavaScript
+**Technologies:**
+- Python (Flask)
+- SQLite
+- HTML
+- CSS
+- JavaScript
 
 [View the project on GitHub](https://github.com/AdamVWood/finance-dashboard)
 
@@ -75,28 +89,32 @@ Technologies:
 
 As part of the Barbados Government scholarship programme, I am completing 150 hours of approved volunteer service through the UWI Give Back Programme.
 
-Current volunteer work:
+**Current volunteer work:**
 
-* **Bookkeeping Volunteer – A.R.C Accounting Services** (Oct 2026 – Present): entering and updating financial records for the firm's bookkeeping.
+- **Bookkeeping Volunteer – A.R.C Accounting Services** (October 2026 – Present): Assisting with bookkeeping activities, including entering and updating financial records.
 
-Each volunteer entry on the site documents the organization, role, dates, and responsibilities. The section will be updated throughout the academic year as additional volunteer hours and experiences are completed.
+This section will be updated as additional volunteer hours and experiences are completed.
 
 ## Project Structure
 
 ```text
 adam-wood-portfolio/
 │
-├── index.html        # Main webpage structure
-├── style.css         # Website styling
-├── index.js          # JavaScript functionality
-├── package.json      # Project metadata
+├── index.html          # Home page
+├── projects.html       # Projects page
+├── experience.html     # Experience page
 │
-└── images/           # Website images and assets (favicon)
+├── style.css           # Website styling
+├── index.js            # JavaScript functionality
+│
+├── images/             # Website images and assets
+│
+└── README.md           # Project documentation
 ```
 
 ## Running Locally
 
-No build step is required. Clone the repository and open `index.html` in a browser:
+No build step is required. Clone the repository and open `index.html` in a browser.
 
 ```bash
 git clone https://github.com/AdamVWood/adam-wood-portfolio.git
@@ -108,24 +126,18 @@ This project was created to develop practical frontend development skills and bu
 
 The project focuses on learning how websites are:
 
-* Structured using HTML
-* Styled using CSS
-* Made responsive for different screen sizes
-* Made interactive using JavaScript
-* Managed using Git and GitHub
+- Structured using HTML
+- Styled using CSS
+- Made responsive for different screen sizes
+- Made interactive using JavaScript
+- Managed using Git and GitHub
 
 ## Future Improvements
 
-* Add additional projects
-* Add images
-* Add a major full-stack project
-* Improve animations and transitions
-* Add a blog section
-* Add a downloadable resume
-* Continue improving accessibility
-* Expand JavaScript functionality
-* Continue documenting volunteer and community service experiences
-* Add volunteer hours progress to the Volunteer Work section (e.g. "12 / 150 hours" with a progress bar toward the UWI Give Back Programme requirement)
+## Future Improvements
+
+- Add a downloadable resume.
+- Continue documenting volunteer and community service experiences, including progress toward the UWI Give Back Programme's 150-hour requirement.
 
 ## Live Website
 
@@ -133,7 +145,7 @@ The project focuses on learning how websites are:
 
 ## Author
 
-Adam Wood
+**Adam Wood**
 
-* GitHub: [AdamVWood](https://github.com/AdamVWood)
-* LinkedIn: [Adam V Wood](https://www.linkedin.com/in/adam-v-wood/)
+- GitHub: [AdamVWood](https://github.com/AdamVWood)
+- LinkedIn: [Adam V Wood](https://www.linkedin.com/in/adam-v-wood/)
